@@ -16,6 +16,21 @@ export interface Project {
 
 export const projects: Project[] = [
 	{
+		slug: 'missouri-vehicle-stops',
+		outlet: 'Recovered Factory',
+		title: 'Missouri Vehicle Stops',
+		description:
+			"An open-data tool built from the Missouri Vehicle Stops Report that shows who gets stopped, why, and what happens next across Missouri's law enforcement agencies. It tracks 25 years of traffic stops, including racial disparities in who gets pulled over, trends in searches and citations, agency-by-agency breakdowns, and a section on 287(g) agreements.",
+		thumbnail: '/images/missouri.webp',
+		link: 'https://vsr.recoveredfactory.net/en',
+		date: '2026-02-01',
+		tags: ['data visualization', 'mapping', 'Svelte', 'policing', 'open data'],
+		collaborators: [],
+		awards: '',
+		featured: true,
+		category: 'Visual & Interactive'
+	},
+	{
 		slug: '287g-watch-mcp',
 		outlet: 'Recovered Factory',
 		title: '287(g) Watch MCP server',

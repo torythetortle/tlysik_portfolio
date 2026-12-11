@@ -8,6 +8,13 @@ export interface Illustration {
 
 export const illustrations: Illustration[] = [
 	{
+		file: 'missouri.webp',
+		title: 'Recovered Factory — Missouri Vehicle Stops map',
+		description: 'Map of Missouri law enforcement agencies made for the Missouri Vehicle Stops project.',
+		tags: ['mapping', 'Cartography', 'data visualization'],
+		link: '/portfolio/missouri-vehicle-stops'
+	},
+	{
 		file: '287g-mcp.webp',
 		title: 'Recovered Factory — 287(g) Watch MCP illustration',
 		description: 'Collage illustration for the Recovered Factory post launching the 287(g) Watch MCP server.',
